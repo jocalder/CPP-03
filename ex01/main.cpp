@@ -6,7 +6,7 @@
 /*   By: jocalder <jocalder@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/27 11:02:06 by jocalder          #+#    #+#             */
-/*   Updated: 2026/01/27 11:20:08 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/01/27 12:21:15 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,19 +14,19 @@
 
 int	main()
 {
-	std::cout << "CREATION OF CLAV AND SCAV." << std::endl;
+	std::cout << "CREATION TEST" << std::endl;
 	ClapTrap	clap("First");
 	ScavTrap	scav("Second");
 	
-	std::cout << "ATTACKS" << std::endl;
+	std::cout << "ATTACK TEST" << std::endl;
 	clap.attack("Third");
 	scav.attack("Third");
 	
-	std::cout << "DAMAGE" << std::endl;
+	std::cout << "DAMAGE TEST" << std::endl;
 	clap.takeDamage(5);
 	scav.takeDamage(42);
 	
-	std::cout << "REPAIR" << std::endl;
+	std::cout << "REPAIR TEST" << std::endl;
 	clap.beRepaired(3);
 	scav.beRepaired(10);
 	

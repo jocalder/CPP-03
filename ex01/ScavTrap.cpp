@@ -6,7 +6,7 @@
 /*   By: jocalder <jocalder@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/27 10:42:33 by jocalder          #+#    #+#             */
-/*   Updated: 2026/01/27 11:01:37 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/01/27 12:42:11 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,19 +34,19 @@ ScavTrap&	ScavTrap::operator=(const ScavTrap& other)
 
 ScavTrap::~ScavTrap()
 {
-	std::cout << "ScavTrap " << name << " has been destroyed" << std::endl;
+	std::cout << "ScavTrap " << name << " has been destroyed!" << std::endl;
 }
 
 void	ScavTrap::attack(const std::string& target)
 {
 	if (hitPoints <= 0 || energyPoints <= 0)
 	{
-		std::cout << "ScavTrap " << name << " can´t attack." << std::endl;
+		std::cout << "ScavTrap " << name << " can´t attack" << std::endl;
 		return ;
 	}
 	energyPoints--;
 	std::cout << "ScavTrap " << name << " attacks " << target
-			<< " causing " << attackDamage << " points of damage."
+			<< " causing " << attackDamage << " points of damage"
 			<< std::endl;
 }
 

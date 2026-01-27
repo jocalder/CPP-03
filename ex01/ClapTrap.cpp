@@ -6,7 +6,7 @@
 /*   By: jocalder <jocalder@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 11:49:17 by jocalder          #+#    #+#             */
-/*   Updated: 2026/01/27 11:27:35 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/01/27 12:42:52 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,14 +38,14 @@ ClapTrap& ClapTrap::operator=(const ClapTrap& other)
 
 ClapTrap::~ClapTrap()
 {
-	std::cout << "ClapTrap " << name << " has been destroyed" << std::endl;
+	std::cout << "ClapTrap " << name << " has been destroyed!" << std::endl;
 }
 
 void	ClapTrap::attack(const std::string& target)
 {
 	if (hitPoints <= 0 || energyPoints <= 0)
 	{
-		std::cout << "ClapTrap " << name << " can´t attack!" << std::endl;
+		std::cout << "ClapTrap " << name << " can´t attack" << std::endl;
 		return ;
 	}
 	energyPoints--;
@@ -68,11 +68,11 @@ void	ClapTrap::beRepaired(unsigned int amount)
 {
 	if (hitPoints <= 0 || energyPoints <= 0)
 	{
-		std::cout << "ClapTrap " << name << " can´t be repired." << std::endl;
+		std::cout << "ClapTrap " << name << " can´t be repired" << std::endl;
 		return ;
 	}
 	energyPoints--;
 	hitPoints += amount;
 	std::cout << "ClapTrap " << name << " repair itself for "
-			<< amount << " HP!" << std::endl;
+			<< amount << " HP" << std::endl;
 }
