@@ -6,7 +6,7 @@
 /*   By: jocalder <jocalder@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 11:18:46 by jocalder          #+#    #+#             */
-/*   Updated: 2026/01/26 11:46:09 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/01/27 11:21:10 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,6 @@ class	ClapTrap
 		virtual void	attack(const std::string& target);
 		void	takeDamage(unsigned int amount);
 		void	beRepaired(unsigned int amount);
-}
+};
 
 #endif
