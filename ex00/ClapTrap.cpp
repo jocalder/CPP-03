@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ClapTrap.cpp                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jocalder <jocalder@student.42.fr>          +#+  +:+       +#+        */
+/*   By: jocalder <jocalder@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 12:03:58 by jocalder          #+#    #+#             */
-/*   Updated: 2026/01/26 09:45:56 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/02/03 14:06:13 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,24 +15,19 @@
 ClapTrap::ClapTrap(const std::string& name)
 	: name(name), hitPoints(10), energyPoints(10), attackDamage(0)
 {
-	std::cout << "ClapTrap " << this->name << " has been created!!" << std::endl;
+	std::cout << "ClapTrap " << this->name << " has been created!" << std::endl;
 }
 
 ClapTrap::~ClapTrap()
 {
-	std::cout << "ClapTrap " << name << " has been destroyed!!" << std::endl;
+	std::cout << "ClapTrap " << name << " has been destroyed!" << std::endl;
 }
 
 void	ClapTrap::attack(const std::string& target)
 {
-	if (hitPoints <= 0)
+	if (hitPoints <= 0 || energyPoints <= 0)
 	{
-		std::cout << "ClapTrap " << name << " can´t attack: no hit points left!" << std::endl;
-		return ;
-	}
-	if (energyPoints <= 0)
-	{
-		std::cout << "ClapTrap " << name << "can´t attack: no energy points left!" << std::endl;
+		std::cout << "ClapTrap " << name << " can´t attack" << std::endl;
 		return ;
 	}
 	energyPoints--;
@@ -52,14 +47,9 @@ void	ClapTrap::takeDamage(unsigned int amount)
 
 void	ClapTrap::beRapaired(unsigned int amount)
 {
-	if (hitPoints <= 0)
+	if (hitPoints <= 0 || energyPoints <= 0)
 	{
-		std::cout << "ClapTrap " << name << " can´t be repaired: no hit points left!" << std::endl;
-		return ;
-	}
-	if (energyPoints <= 0)
-	{
-		std::cout << "ClapTrap " << name << " can´t be repaired: no energy points left!" << std::endl;
+		std::cout << "ClapTrap " << name << " can´t be repired" << std::endl;
 		return ;
 	}
 	energyPoints--;

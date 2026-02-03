@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ClapTrap.cpp                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jocalder <jocalder@student.42.fr>          +#+  +:+       +#+        */
+/*   By: jocalder <jocalder@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 11:49:17 by jocalder          #+#    #+#             */
-/*   Updated: 2026/01/27 12:43:09 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/02/03 14:05:16 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,7 @@ void	ClapTrap::attack(const std::string& target)
 {
 	if (hitPoints <= 0 || energyPoints <= 0)
 	{
-		std::cout << "ClapTrap " << name << " can´t attack!" << std::endl;
+		std::cout << "ClapTrap " << name << " can´t attack" << std::endl;
 		return ;
 	}
 	energyPoints--;
