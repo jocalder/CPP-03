@@ -6,7 +6,7 @@
 /*   By: jocalder <jocalder@student.42madrid.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/26 11:49:17 by jocalder          #+#    #+#             */
-/*   Updated: 2026/02/03 14:05:16 by jocalder         ###   ########.fr       */
+/*   Updated: 2026/02/03 14:16:45 by jocalder         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,9 +49,8 @@ void	ClapTrap::attack(const std::string& target)
 		return ;
 	}
 	energyPoints--;
-	std::cout << "ClapTrap " << name << " attacks "
-			<< target << ", causing " << attackDamage
-			<< " points of damage" << std::endl;
+	std::cout << "ClapTrap " << name << " attacks " << target
+			<< " causing " << attackDamage << " points of damage" << std::endl;
 }
 
 void	ClapTrap::takeDamage(unsigned int amount)
@@ -59,9 +58,9 @@ void	ClapTrap::takeDamage(unsigned int amount)
 	hitPoints -= amount;
 	if (hitPoints <= 0)
 		hitPoints = 0;
-	std::cout << "Claptrap " << name << " takes "
-			<< amount << " damage; HP left: "
-			<< hitPoints << std::endl; 
+	std::cout << "ClapTrap " << name << " takes "
+			<< amount << " points of damage; hit points left: "
+			<< hitPoints << std::endl;
 }
 
 void	ClapTrap::beRepaired(unsigned int amount)
@@ -73,6 +72,7 @@ void	ClapTrap::beRepaired(unsigned int amount)
 	}
 	energyPoints--;
 	hitPoints += amount;
-	std::cout << "ClapTrap " << name << " repair itself for "
-			<< amount << " HP" << std::endl;
+	std::cout << "ClapTrap " << name << " repairs itself for "
+			<< amount << " hit points! Total hit points: "
+			<< hitPoints << std::endl;
 }
